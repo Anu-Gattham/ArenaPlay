@@ -1,0 +1,123 @@
+.box {
+  padding: 20px;
+  background-color: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+}
+
+.searchbox {
+  margin-bottom: 20px;
+}
+
+.search-input-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1em;
+}
+
+.filter-button {
+  padding: 10px 20px;
+  background-color: #646cff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.filter-button:hover {
+  background-color: #535bf2;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.tournament-box {
+  background-color: #242424;
+  border-radius: 20px;
+  width: 300px;
+  padding: 15px;
+  box-sizing: border-box;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.tournament-box .header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.tournament-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.content h2 {
+  margin: 0 0 5px 0;
+}
+
+.content .game {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.dates, .players {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9em;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  background-color: #444;
+  border-radius: 10px;
+  height: 10px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.progress-bar .filled {
+  background-color: #646cff;
+  height: 100%;
+  width: 0;
+  transition: width 0.5s ease;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.join, .details {
+  background-color: #646cff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  flex: 1;
+  margin: 0 5px;
+}
+
+.join:hover, .details:hover {
+  background-color: #535bf2;
+}

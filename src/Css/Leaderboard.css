@@ -1,0 +1,119 @@
+
+.leaderboard-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #1b1b2f;
+    border-radius: 0px;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.subheading {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.leaderboard {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.player-card {
+    display: flex;
+    justify-content: space-between;
+    background-color: #2c2c3e;
+    border-radius: 8px;
+    padding: 15px;
+    align-items: center;
+    transition: background 0.3s ease;
+}
+
+.player-card:hover {
+    background-color: #3a3a55;
+}
+
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rank {
+    font-size: 1.2rem;
+    width: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.details .name {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.details .rank-label {
+    background-color: #444;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    margin-top: 4px;
+    display: inline-block;
+    
+}
+
+
+.details .record {
+    font-size: 0.8rem;
+    color: #bbb;
+}
+
+.details .record span {
+    margin-left: 10px;
+    color: #f1c40f;
+}
+
+.stats {
+    text-align: right;
+    width: 200px;
+}
+
+.trend.up {
+    color: #2ecc71;
+}
+
+.trend.down {
+    color: #e74c3c;
+}
+
+.points {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.progress-bar {
+    background-color: #444;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.filled {
+    background-color: #00d4ff;
+    height: 100%;
+}
+
+.progress-text {
+    font-size: 0.75rem;
+    color: #ccc;
+    margin-top: 3px;
+}
